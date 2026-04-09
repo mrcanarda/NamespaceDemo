@@ -1,0 +1,15 @@
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/NamespaceDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/NamespaceDemo.AssemblyInfoInputs.cache
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/NamespaceDemo.AssemblyInfo.cs
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/NamespaceDemo.csproj.CoreCompileInputs.cache
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/NamespaceDemo.sourcelink.json
+/Users/canarda/CSharpLearning/NamespaceDemo/bin/Debug/net10.0/NamespaceDemo
+/Users/canarda/CSharpLearning/NamespaceDemo/bin/Debug/net10.0/NamespaceDemo.deps.json
+/Users/canarda/CSharpLearning/NamespaceDemo/bin/Debug/net10.0/NamespaceDemo.runtimeconfig.json
+/Users/canarda/CSharpLearning/NamespaceDemo/bin/Debug/net10.0/NamespaceDemo.dll
+/Users/canarda/CSharpLearning/NamespaceDemo/bin/Debug/net10.0/NamespaceDemo.pdb
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/NamespaceDemo.dll
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/refint/NamespaceDemo.dll
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/NamespaceDemo.pdb
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/NamespaceDemo.genruntimeconfig.cache
+/Users/canarda/CSharpLearning/NamespaceDemo/obj/Debug/net10.0/ref/NamespaceDemo.dll
